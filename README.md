@@ -1,6 +1,7 @@
 
 # Davi Galdino
 Estudante da área de tecnologia, interessado em desenvolvimento web e programação.
+
 Atualmente, estou desenvolvendo meus conhecimentos em programação, buscando aprender novas tecnologias e criar projetos que transformem ideias em soluções.
 
 ## Sobre mim
@@ -20,14 +21,17 @@ Atualmente, estou desenvolvendo meus conhecimentos em programação, buscando ap
 
 ### NBeat
 Jogo de ritmo desenvolvido com JavaScript e Phaser 3.
+
 [ Acessar projeto ](https://d-galdino.github.io/Nbeat-main/)
 
 ### Caça ao Tesouro
 Atividade desenvolvida durante o Programa Trilhas, utilizando HTML.
+
 [ Acessar projeto ](https://d-galdino.github.io/Trilhas-Atividade-Tesouro/)
 
 ### Formulário de Inscrição
 Projeto desenvolvido em parceria com José Roberto durante o Programa Trilhas, com validação de dados e interface responsiva.
+
 [ Acessar projeto ](https://validation-forms.nivanostudio.com.br/)
 
 ## Portfólio
