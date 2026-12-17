@@ -38,4 +38,5 @@ Projeto desenvolvido em parceria com José Roberto durante o Programa Trilhas, c
 [ Acessar meu portfólio profissional ](https://d-galdino.github.io/Portifolio/)
 
 ## Contato
-GitHub: [d-galdino](https://github.com/d-galdino)
+- GitHub: [d-galdino](https://github.com/d-galdino)
+- LinkedIn: [Meu perfil profissional](https://www.linkedin.com/in/davi-galdino-mota-3724b7346/)
